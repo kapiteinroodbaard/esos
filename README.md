@@ -25,11 +25,11 @@ De distributie-APK staat onder `dist/` met het versienummer in de bestandsnaam.
 Voer `connectedDebugAndroidTest` alleen op een wegwerp-emulator uit: Gradle kan
 de doelapp na de test verwijderen, inclusief app-private instellingen.
 
-`org.esos.app` is een **tijdelijke** application ID. De uitgever moet voor
-publicatie een unieke, beheerste ID/namespace en bijbehorende Kotlin-packages
-vastleggen. De bron is MIT-gelicentieerd; dependency- en native-librarylicenties
-en F-Droid inclusion/buildbeleid moeten vóór uitgifte apart worden nagekeken.
-Er is nog geen F-Droid-buildmetadata of inclusion-goedkeuring.
+De application ID is `io.github.kapiteinroodbaard.esos` (vanaf 1.4.0; daarvoor
+`org.esos.app`, dus oudere installaties moeten opnieuw geïnstalleerd worden).
+De Kotlin-packages heten nog `org.esos.app`. De bron is MIT-gelicentieerd.
+Store-metadata voor F-Droid staat in `fastlane/metadata/android/nl-NL`, het
+ontwerp-buildrecept voor fdroiddata in `fdroid/`.
 
 ## Spraak testen
 

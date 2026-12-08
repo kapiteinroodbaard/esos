@@ -1,0 +1,25 @@
+<p><b>Let op: e-SOS is een prototype en is niet gevalideerd als noodvoorziening. Gebruik het niet als je enige manier om hulp te krijgen.</b></p>
+
+<p>e-SOS waarschuwt je noodcontacten als je zelf geen hulp kunt bellen. De app werkt volledig offline: geen account, geen server, geen Google Play Services en geen trackers.</p>
+
+<p><b>Wanneer gaat het alarm af?</b></p>
+<ul>
+<li>Je drukt op de SOS-knop in de app of op het startscherm-widget.</li>
+<li>Je roept een vaste hulpzin, zoals "help help" (offline spraakherkenning met Vosk).</li>
+<li>De telefoon detecteert een val.</li>
+<li>Je telefoon is te lang niet ontgrendeld.</li>
+<li>Je mist een dagelijkse check-in.</li>
+</ul>
+
+<p>Bij automatische meldingen vraagt de app eerst "Gaat het goed?" en telt af, zodat je een vals alarm kunt annuleren.</p>
+
+<p><b>Wat gebeurt er bij een alarm?</b></p>
+<ul>
+<li>Je contacten krijgen een SMS met de reden en, als die beschikbaar is, je GPS-locatie als kaartlink. Komt de locatie later binnen, dan volgt een aanvullende SMS.</li>
+<li>Daarna belt de app je contacten één voor één.</li>
+<li>Een alarmgeluid, trillen in morse-SOS en een rode schermrand maken duidelijk dat het alarm loopt.</li>
+</ul>
+
+<p>De app bewaart geen opnames of transcripten. Het eenvoudige Start-scherm heeft grote letters en is bedoeld voor senioren.</p>
+
+<p>SMS en bellen kosten geld volgens je eigen abonnement. Test alleen met contacten die ervan weten.</p>

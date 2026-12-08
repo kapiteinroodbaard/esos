@@ -11,11 +11,11 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "org.esos.app"
+        applicationId = "io.github.kapiteinroodbaard.esos"
         minSdk = 34
         targetSdk = 36
-        versionCode = 44
-        versionName = "1.3.4"
+        versionCode = 45
+        versionName = "1.4.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     signingConfigs {
@@ -40,6 +40,11 @@ android {
     }
     kotlinOptions { jvmTarget = "17" }
     testOptions { unitTests.isReturnDefaultValues = true }
+    // F-Droid weigert het versleutelde dependency-blok dat AGP standaard in het signing-blok zet.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
 }
 
 val semanticVersion = android.defaultConfig.versionName

@@ -1,0 +1,1 @@
+Nieuwe application ID voor publicatie op F-Droid. Een eerder zelf geïnstalleerde e-SOS (org.esos.app) wordt niet bijgewerkt: verwijder die en stel je contacten opnieuw in.
