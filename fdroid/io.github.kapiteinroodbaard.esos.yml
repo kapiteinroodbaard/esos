@@ -1,8 +1,8 @@
-# Ontwerp voor metadata/io.github.kapiteinroodbaard.esos.yml in gitlab.com/fdroid/fdroiddata.
-# Niet door Gradle gebruikt; kopieer naar een fork van fdroiddata en test met fdroidserver.
 Categories:
+  - Emergency Action
   - Phone & SMS
 License: MIT
+AuthorName: kapiteinroodbaard
 SourceCode: https://github.com/kapiteinroodbaard/esos
 IssueTracker: https://github.com/kapiteinroodbaard/esos/issues
 
@@ -12,18 +12,16 @@ RepoType: git
 Repo: https://github.com/kapiteinroodbaard/esos.git
 
 Builds:
-  - versionName: 1.4.0
-    versionCode: 45
-    commit: v1.4.0
+  - versionName: 1.4.1
+    versionCode: 46
+    commit: a465a4180b2c5183e23eed70a58b31d4e830aff0
     subdir: app
     gradle:
       - yes
-    # Vosk-spraakmodel (Apache-2.0, data, geen code), bron en SHA-256 in
-    # app/src/main/assets/models/README.md.
     scanignore:
       - app/src/main/assets/models/vosk-model-small-nl-0.22.zip
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 1.4.0
-CurrentVersionCode: 45
+CurrentVersion: 1.4.1
+CurrentVersionCode: 46
