@@ -1,0 +1,1 @@
+New application ID for publication on F-Droid. A previously sideloaded e-SOS (org.esos.app) is not updated: uninstall it and set up your contacts again.

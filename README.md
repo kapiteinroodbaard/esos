@@ -28,8 +28,9 @@ de doelapp na de test verwijderen, inclusief app-private instellingen.
 De application ID is `io.github.kapiteinroodbaard.esos` (vanaf 1.4.0; daarvoor
 `org.esos.app`, dus oudere installaties moeten opnieuw geïnstalleerd worden).
 De Kotlin-packages heten nog `org.esos.app`. De bron is MIT-gelicentieerd.
-Store-metadata voor F-Droid staat in `fastlane/metadata/android/nl-NL`, het
-ontwerp-buildrecept voor fdroiddata in `fdroid/`.
+Store-metadata voor F-Droid staat in `fastlane/metadata/android` (nl-NL en en-US), het
+ontwerp-buildrecept voor fdroiddata in `fdroid/`. Afbeeldingen staan alleen
+in `en-US`; F-Droid gebruikt die ook voor andere talen.
 
 ## Spraak testen
 

@@ -1,0 +1,27 @@
+<p><b>Note: e-SOS is a prototype and has not been validated as an emergency device. Do not rely on it as your only way to get help.</b></p>
+
+<p><b>The app is in Dutch only.</b> Voice detection uses a bundled Dutch speech model.</p>
+
+<p>e-SOS alerts your emergency contacts when you cannot call for help yourself. It works fully offline: no account, no server, no Google Play Services and no trackers.</p>
+
+<p><b>When does the alarm go off?</b></p>
+<ul>
+<li>You press the SOS button in the app or on the home-screen widget.</li>
+<li>You call out a fixed help phrase such as "help help" (offline speech recognition with Vosk).</li>
+<li>The phone detects a fall.</li>
+<li>Your phone has not been unlocked for too long.</li>
+<li>You miss a daily check-in.</li>
+</ul>
+
+<p>For automatic triggers the app first asks "Are you OK?" and counts down, so you can cancel a false alarm.</p>
+
+<p><b>What happens during an alarm?</b></p>
+<ul>
+<li>Your contacts get an SMS with the reason and, when available, your GPS location as a map link. If the location arrives later, a follow-up SMS is sent.</li>
+<li>The app then calls your contacts one by one.</li>
+<li>An alarm sound, SOS morse vibration and a red screen border make clear the alarm is running.</li>
+</ul>
+
+<p>The app stores no recordings or transcripts. The simple Start screen uses large type and is meant for older people.</p>
+
+<p>SMS and calls are charged by your own phone plan. Only test with contacts who know about it.</p>

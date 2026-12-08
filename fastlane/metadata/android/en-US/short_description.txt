@@ -1,0 +1,1 @@
+Offline SOS button: alerts your contacts by SMS and phone call, with location
