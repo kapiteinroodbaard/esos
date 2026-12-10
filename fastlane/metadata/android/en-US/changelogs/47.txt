@@ -1,0 +1,1 @@
+Smaller app: unused code is stripped.

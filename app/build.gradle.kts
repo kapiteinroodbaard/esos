@@ -14,9 +14,18 @@ android {
         applicationId = "io.github.kapiteinroodbaard.esos"
         minSdk = 34
         targetSdk = 36
-        versionCode = 46
-        versionName = "1.4.1"
+        versionCode = 47
+        versionName = "1.4.2"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        // Voor F-Droid: -Pesos.abi=<abi> bouwt een APK met alleen die ABI en
+        // versionCode*10+n, zodat elke ABI een eigen versionCode heeft.
+        val abi = providers.gradleProperty("esos.abi").orNull
+        if (abi != null) {
+            val abis = listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64")
+            require(abi in abis) { "esos.abi moet een van $abis zijn" }
+            ndk { abiFilters += abi }
+            versionCode = versionCode!! * 10 + abis.indexOf(abi) + 1
+        }
     }
     signingConfigs {
         val propertiesFile = File(System.getProperty("user.home"), ".android-toolchain/esos-signing.properties")
@@ -31,7 +40,12 @@ android {
         }
     }
     buildTypes {
-        release { signingConfig = signingConfigs.findByName("release") }
+        release {
+            signingConfig = signingConfigs.findByName("release")
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+        }
     }
     buildFeatures { compose = true }
     compileOptions {
