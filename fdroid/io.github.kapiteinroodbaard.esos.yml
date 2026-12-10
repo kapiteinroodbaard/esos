@@ -12,16 +12,56 @@ RepoType: git
 Repo: https://github.com/kapiteinroodbaard/esos.git
 
 Builds:
-  - versionName: 1.4.1
-    versionCode: 46
-    commit: a465a4180b2c5183e23eed70a58b31d4e830aff0
+  - versionName: 1.4.2
+    versionCode: 471
+    commit: 901a2a8dccf1039cbebe68a012b033678177089e
     subdir: app
     gradle:
       - yes
     scanignore:
       - app/src/main/assets/models/vosk-model-small-nl-0.22.zip
+    gradleprops:
+      - esos.abi=armeabi-v7a
+
+  - versionName: 1.4.2
+    versionCode: 472
+    commit: 901a2a8dccf1039cbebe68a012b033678177089e
+    subdir: app
+    gradle:
+      - yes
+    scanignore:
+      - app/src/main/assets/models/vosk-model-small-nl-0.22.zip
+    gradleprops:
+      - esos.abi=arm64-v8a
+
+  - versionName: 1.4.2
+    versionCode: 473
+    commit: 901a2a8dccf1039cbebe68a012b033678177089e
+    subdir: app
+    gradle:
+      - yes
+    scanignore:
+      - app/src/main/assets/models/vosk-model-small-nl-0.22.zip
+    gradleprops:
+      - esos.abi=x86
+
+  - versionName: 1.4.2
+    versionCode: 474
+    commit: 901a2a8dccf1039cbebe68a012b033678177089e
+    subdir: app
+    gradle:
+      - yes
+    scanignore:
+      - app/src/main/assets/models/vosk-model-small-nl-0.22.zip
+    gradleprops:
+      - esos.abi=x86_64
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 1.4.1
-CurrentVersionCode: 46
+VercodeOperation:
+  - 10*%c+1
+  - 10*%c+2
+  - 10*%c+3
+  - 10*%c+4
+CurrentVersion: 1.4.2
+CurrentVersionCode: 474

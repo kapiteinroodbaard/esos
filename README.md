@@ -31,6 +31,8 @@ De Kotlin-packages heten nog `org.esos.app`. De bron is MIT-gelicentieerd.
 Store-metadata voor F-Droid staat in `fastlane/metadata/android` (nl-NL en en-US), het
 ontwerp-buildrecept voor fdroiddata in `fdroid/`. Afbeeldingen staan alleen
 in `en-US`; F-Droid gebruikt die ook voor andere talen.
+F-Droid bouwt per ABI met `-Pesos.abi=<abi>` (versionCode ×10 + 1..4 voor
+armeabi-v7a, arm64-v8a, x86, x86_64); de eigen `export*Apk`-taken blijven universeel.
 
 ## Spraak testen
 
